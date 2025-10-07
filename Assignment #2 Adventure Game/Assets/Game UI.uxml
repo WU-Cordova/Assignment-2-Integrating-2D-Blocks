@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="NPC Dialogue" src="project://database/Assets/NPC%20Dialogue.uxml?fileID=9197481963319205126&amp;guid=e123e03a5499f48afb2f64af3f96ffcb&amp;type=3#NPC Dialogue" />
+    <ui:VisualElement name="HealthBarBackground" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Art/Ducko/UI/UIHealthFrame.png?fileID=21300000&amp;guid=b47cdbd2062c5e64ba5a0bf3f6b045b1&amp;type=3#UIHealthFrame&quot;); width: 562px; height: 245px; -unity-background-scale-mode: scale-to-fit;">
+        <ui:VisualElement name="HealthBarContainer" style="flex-grow: 1; width: 297px; -unity-background-scale-mode: stretch-to-fill; overflow: hidden; height: 84px; position: absolute; top: 71px; left: 231px;">
+            <ui:VisualElement name="HealthBar" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Art/Ducko/UI/UIHealthBar.png?fileID=21300000&amp;guid=39fe000f2b6d9d04b93d6a76310e29aa&amp;type=3#UIHealthBar&quot;); position: absolute; top: 3px; left: 3px; right: -2px; bottom: -3px; -unity-background-scale-mode: stretch-to-fill; width: 100%; height: 100%; align-items: stretch; justify-content: space-between; align-self: center;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="CharacterPortrait" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/Ducko/UI/CharacterPortrait.png?fileID=21300000&amp;guid=0332b35b8fe3cf8458eb0558889493d1&amp;type=3#CharacterPortrait&quot;); -unity-background-scale-mode: scale-to-fit; position: absolute; top: 13px; left: -93px; right: 229px; bottom: 22px;" />
+    </ui:VisualElement>
+    <ui:Instance template="NPC Dialogue" name="NPCDialogue" style="position: absolute; top: 70%; left: 10%; right: 10%; bottom: 0%;" />
+</ui:UXML>
